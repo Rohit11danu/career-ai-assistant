@@ -271,7 +271,34 @@ Unlike traditional resume analyzer projects, this system does not stop at job ma
 ## 🛠️ Installation
 
 ```bash
-git clone https://github.com/your-username/career-ai.git
+git clone https://github.com/Rohit11danu/career-ai.git
 cd career-ai
 pip install -r requirements.txt
 python app.py
+
+
+---
+
+## ▶️ Usage
+
+- Launch the web application
+- Upload your resume
+- View ATS score and job recommendations
+- Check missing skills and improvement suggestions
+- Explore interview and coding practice recommendations
+
+
+
+---
+
+## 📚 Conclusion
+
+The **AI Resume Analyzer and Job Recommendation System** is more than a resume screening tool. It is a complete **career guidance and preparation platform** that helps candidates understand their profile, improve their resume, discover suitable job roles, identify skill gaps, and prepare for interviews and coding rounds.
+
+
+---
+
+## 👨‍💻 Author
+
+**Rohit danu**
+
